@@ -1,6 +1,5 @@
 # 💫 About Me:
-### 🏆 GitHub Trophies
-![trophy](https://github-profile-trophy.vercel.app/?username=MainHuRana&theme=flat&column=4&margin-w=15&margin-h=15)
+
 <br>Debasis Rana<br><br>Second-year CSE student at KIIT, focusing on AI and Machine Learning.<br><br>- Currently writing C and working through Data Structures and Algorithms — building the base you need before jumping into anything serious in AI/ML<br>- Not chasing shortcuts, just trying to actually understand how things work under the hood<br>- This profile will grow as I do — expect it to look pretty different a year from now<br><br>What I know:C<br>What I'm working on:DSA<br>Where I'm headed: AI/ML<br><br>If you're on a similar path or want to talk about any of this, feel free to reach out.
 
 
