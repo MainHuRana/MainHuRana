@@ -1,11 +1,4 @@
-## Hi there 👋
-
-<!--
-**MainHuRana/MainHuRana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...# 💫 About Me:
+# 💫 About Me:
 # Debasis Rana<br><br>I'm a second-year CSE student at KIIT, focusing on AI and Machine Learning.<br><br>Right now I'm deep in the fundamentals — writing C, working through Data Structures and Algorithms, and building the kind of base you need before jumping into anything serious in AI/ML. Not chasing shortcuts, just trying to actually understand how things work under the hood.<br><br>This profile will grow as I do. Expect it to look pretty different a year from now.<br><br>What I know: C<br>What I'm working on: DSA<br>Where I'm headed: AI/ML<br><br>If you're on a similar path or want to talk about any of this, feel free to reach out.
 
 
@@ -29,11 +22,3 @@ Here are some ideas to get you started:
 [![](https://komarev.com/ghpvc/?username=MainHuRana&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
